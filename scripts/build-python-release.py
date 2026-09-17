@@ -16,6 +16,8 @@ import zipfile
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SDK_DISTRIBUTION = "deepseek-harness-sdk"
 RUNTIME_DISTRIBUTION = "deepseek-harness-runtime-bin"
